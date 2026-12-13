@@ -1,5 +1,5 @@
 /**
- * Fantasy Travel: page behavior.
+ * FarWander: page behavior.
  *
  * Hero slideshow (with pause control), navbar scroll and mobile menu state, footer year,
  * and AOS setup. Loaded with `defer`. Works without AOS. The slideshow and AOS both

@@ -1,6 +1,6 @@
 {
-  "name": "Fantasy Travel",
-  "short_name": "Fantasy Travel",
+  "name": "FarWander",
+  "short_name": "FarWander",
   "description": "A fictional travel landing page built with HTML, CSS, and vanilla JavaScript.",
   "start_url": "./",
   "scope": "./",

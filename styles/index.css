@@ -1,5 +1,5 @@
 /**
- * Fantasy Travel: main stylesheet.
+ * FarWander: main stylesheet.
  *
  * Components in page order, then responsive overrides, then progressive-enhancement
  * fallbacks. Uses the custom properties from tokens.css. Class names follow BEM.
@@ -62,7 +62,6 @@ body {
 
 .navbar__logo {
   height: clamp(35px, 5vw, 50px);
-  filter: invert(100%);
 }
 
 .navbar__item {
@@ -562,7 +561,6 @@ body {
 .footer__logo {
   width: clamp(150px, 25vw, 250px);
   opacity: 0.7;
-  filter: invert(100%);
 }
 
 .footer__content {
@@ -653,7 +651,6 @@ body {
 
   .navbar__mobile-logo {
     height: clamp(35px, 8vw, 50px);
-    filter: invert(100%);
   }
 
   .navbar__toggle {

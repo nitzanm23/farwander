@@ -2,14 +2,14 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="Fantasy Travel logo" width="420" />
+  <img src="./assets/logos/logo.svg" alt="FarWander logo" width="420" />
 
-  <h1>✈️ Fantasy Travel</h1>
+  <h1>✈️ FarWander</h1>
 
   <h3>A responsive travel landing page built with HTML, CSS, and vanilla JavaScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/fantasy-travel/">
+    <a href="https://nitzanm23.github.io/farwander/">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit-4CAF50?style=for-the-badge" alt="Open the live demo" />
     </a>
   </p>
@@ -18,22 +18,22 @@
     <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
-    <a href="https://github.com/nitzanm23/fantasy-travel/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/fantasy-travel/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/farwander/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/farwander/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Fantasy Travel demo: opening screen, hero slideshow, destinations, gallery, and booking section" width="100%" />
+  <img src="./docs/demo.gif" alt="FarWander demo: opening screen, hero slideshow, destinations, gallery, and booking section" width="100%" />
 </p>
 
 ---
 
 ## 🎯 Overview
 
-**Fantasy Travel** is a single-page landing page for a fictional travel brand, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript.
+**FarWander** is a single-page landing page for a fictional travel brand, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript.
 
 The visual base follows the Modern Web tutorial credited below. I extended it with a branded opening screen, BEM-structured CSS, an accessible mobile menu, and slideshow controls.
 
@@ -76,7 +76,7 @@ The visual base follows the Modern Web tutorial credited below. I extended it wi
 ## 📁 Project Structure
 
 ```text
-fantasy-travel/
+farwander/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons
 ├── sitemap.xml           # page list for search engines, linked from the root robots.txt
@@ -129,8 +129,8 @@ Checked in Chrome at five widths (360-1440px), including keyboard-only navigatio
 
 <table>
   <tr>
-    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="Fantasy Travel hero on desktop" width="100%" /></td>
-    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="Fantasy Travel hero on mobile" width="100%" /></td>
+    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="FarWander hero on desktop" width="100%" /></td>
+    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="FarWander hero on mobile" width="100%" /></td>
     <td width="18%" valign="top"><img src="./docs/screenshots/mobile-menu.png" alt="Open mobile navigation menu" width="100%" /></td>
   </tr>
 </table>
@@ -156,6 +156,7 @@ Checked in Chrome at five widths (360-1440px), including keyboard-only navigatio
 ## 🙏 Credits & License
 
 - **Tutorial:** [Responsive Travel website using HTML, CSS and Javascript](https://dev.to/themodernweb/responsive-website-using-css-and-js-full-of-animations-3ico) by Modern Web, with starter files from [kunaal438/travel-one-page-website](https://github.com/kunaal438/travel-one-page-website).
+- **Artwork:** The logo, the mark, and the app icons are my own design.
 - **Photos:** From the tutorial's starter files. Their original sources are not documented there.
 - **Libraries & fonts:** AOS (MIT), Font Awesome Free icons (CC BY 4.0), Poppins (OFL 1.1), and Roboto Slab (Apache 2.0). License files are in `vendor/`.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.
