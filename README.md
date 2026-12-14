@@ -29,7 +29,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="FarWander demo: opening screen, hero slideshow, destinations, gallery, and booking section" width="100%" />
+  <img src="./docs/demo.gif" alt="FarWander demo: opening screen, hero slideshow, destinations, gallery, and booking section" width="640" />
 </p>
 
 ---
