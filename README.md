@@ -69,7 +69,7 @@ The visual base follows the Modern Web tutorial credited below. I extended it wi
 - **AOS 2.3.1:** scroll animations, self-hosted in `vendor/aos/`
 - **Font Awesome Free 6.7.2:** five icons, inlined as an SVG sprite
 - **Poppins & Roboto Slab:** self-hosted `.woff2` fonts in `vendor/fonts/`
-- **GitHub Actions:** HTML validation, Lighthouse CI, and GitHub Pages deployment
+- **GitHub Actions:** Prettier check, HTML validation, Lighthouse CI, and GitHub Pages deployment
 
 ---
 
@@ -117,7 +117,7 @@ Then open `http://localhost:8000`. No `npm install` or build step is needed.
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-validate` checks the markup, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): Prettier checks the formatting, `html-validate` checks the markup, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
 
 ### Testing
 
