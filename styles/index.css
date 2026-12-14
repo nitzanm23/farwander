@@ -5,11 +5,6 @@
  * fallbacks. Uses the custom properties from tokens.css. Class names follow BEM.
  */
 
-/* ========== UTILITIES ========== */
-.u-shadow-black {
-  filter: var(--drop-shadow-black);
-}
-
 /* ========== GLOBAL ========== */
 html {
   /* Anchor targets land below the fixed navbar instead of under it. */

@@ -12,7 +12,8 @@
   --color-text: #ffffff;
   --color-text-muted: #c8c8c8; /* Solid color, not opacity, so contrast stays WCAG AA. */
   --color-border: #2d2d2d;
-  --color-loader-background: rgb(173, 169, 150);
+  /* Same as theme-color, so the install splash and the loader match. */
+  --color-loader-background: #161813;
   --color-focus: #f4d06f;
 
   /* ========== GRADIENTS ========== */
@@ -70,7 +71,6 @@
   --radius-full: 999px;
 
   /* ========== EFFECTS ========== */
-  --drop-shadow-black: drop-shadow(-6.4px 6.2px 8px rgba(0, 0, 0, 0.6));
 
   /* ========== MOTION ========== */
   --transition-fast: 0.25s ease;
