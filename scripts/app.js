@@ -41,7 +41,7 @@
     SLIDER_INTERVAL_MS: 5000,
     NAVBAR_SCROLL_THRESHOLD: 188,
     GRID_STEP_DELAY_MS: 100,
-    MOBILE_MENU_QUERY: "(max-width: 798px)", // Keep in sync with the breakpoint in index.css.
+    MOBILE_MENU_QUERY: "(max-width: 798px)", // Keep in sync with the breakpoint in index.css
   });
 
   // --- DOM Cache ---

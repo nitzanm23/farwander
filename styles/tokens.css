@@ -1,8 +1,8 @@
 /**
  * FarWander: design tokens.
  *
- * The single source for colors, gradients, typography, spacing, radius, effects, motion,
- * and z-index layers. Other stylesheets use these variables instead of literal values.
+ * The single source for colors, gradients, typography, spacing, radius, motion, and z-index
+ * layers. Other stylesheets use these variables instead of literal values.
  */
 
 :root {
@@ -10,7 +10,7 @@
   --color-background: #161813;
   --color-background-dark: #000000;
   --color-text: #ffffff;
-  --color-text-muted: #c8c8c8; /* Solid color, not opacity, so contrast stays WCAG AA. */
+  --color-text-muted: #c8c8c8; /* Solid color, not opacity, so contrast stays WCAG AA */
   --color-border: #2d2d2d;
   /* Same as theme-color, so the install splash and the loader match. */
   --color-loader-background: #161813;
@@ -69,8 +69,6 @@
   --radius-sm: clamp(8px, 1vw, 10px);
   --radius-md: clamp(15px, 2vw, 20px);
   --radius-full: 999px;
-
-  /* ========== EFFECTS ========== */
 
   /* ========== MOTION ========== */
   --transition-fast: 0.25s ease;
