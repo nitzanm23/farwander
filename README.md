@@ -101,7 +101,7 @@ farwander/
 │   └── app.js            # slideshow, navigation, AOS setup, footer year
 ├── vendor/               # self-hosted AOS and fonts, with license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---
